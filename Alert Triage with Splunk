@@ -10,10 +10,6 @@ Task 3 — Threshold Rules & Splunk Queries
 • Which Splunk search detected brute force activity?
 
 index=wineventlog sourcetype=WinEventLog:Security EventCode=4625 | stats count by src_ip
-
-
-
-
 • What threshold rule triggered the alert?
 → More than 5 failed login attempts within 10 minutes
 • Flag gained after this alert: → THM{split_the_failures}
